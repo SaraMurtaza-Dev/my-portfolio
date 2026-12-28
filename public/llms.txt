@@ -1,0 +1,69 @@
+# Sara Murtaza — AI Developer Portfolio
+
+## Who is Sara Murtaza?
+
+Sara Murtaza is an AI Developer based in Islamabad, Pakistan, specializing in agentic AI application development and full-stack engineering.
+
+She builds autonomous multi-agent systems, Retrieval-Augmented Generation (RAG) pipelines, and production-grade AI applications using Python, FastAPI, LangChain, LangGraph, and Next.js.
+
+## Contact & Links
+
+- Website: https://saramurtaza.dev
+- GitHub: https://github.com/SaraMurtaza
+- LinkedIn: https://www.linkedin.com/in/sara-murtaza-05b0793b1/
+- Email: serrasidhu0@gmail.com
+- Location: Islamabad, Pakistan
+
+## Current Availability
+
+Sara is currently available for:
+- Freelance AI engineering projects
+- Autonomous agent development
+- RAG pipeline architecture and implementation
+- AI consulting and architectural audits
+- Fractional AI engineering roles
+
+## Core Technical Skills
+
+### AI & Agent Systems
+- Autonomous multi-agent systems with LangGraph and LangChain
+- OpenAI Agents SDK and Assistants API
+- Retrieval-Augmented Generation (RAG) with hybrid vector + keyword search
+- Prompt engineering, structured outputs, and Pydantic schema enforcement
+- Agent evaluation and red-teaming methodologies
+
+### Backend
+- Python, FastAPI (async REST APIs with streaming SSE endpoints)
+- PostgreSQL, pgvector (HNSW indexing, hybrid search with RRF)
+- Docker containerization for AI services
+
+### Frontend
+- Next.js (App Router), TypeScript, React
+- Tailwind CSS, GSAP animations
+
+## Featured Projects
+
+### 1. AI YouTube Video Understanding & Action Agent
+An autonomous multi-stage AI agent that ingests YouTube videos, parses timestamped transcripts, and synthesizes structured action summaries. Built with Python, FastAPI, LangChain, Gemini API, Next.js, and Docker. Achieved 92% reduction in video analysis time.
+
+### 2. AI Technical Interview Coach & Evaluator
+A real-time conversational agent that simulates technical engineering interviews and delivers rubric-based assessments. Built with Python, FastAPI, OpenAI Agents SDK, React, and TypeScript. Achieved 88% score correlation with human senior engineer evaluations.
+
+### 3. Enterprise Document RAG Knowledge Engine
+A production-grade knowledge retrieval engine combining hybrid dense + sparse search, metadata filtering, and hallucination guardrails. Built with Python, FastAPI, PostgreSQL, pgvector, LangGraph, Next.js, and Docker. Achieved 94% faithfulness score on Ragas evaluation.
+
+## Work Experience
+
+- **AI Developer** at FISTA Solutions (Sep 2025 – Feb 2026): Developed AI-powered web applications, RAG pipelines, and autonomous agent systems.
+- **BS Computer Science** at Virtual University of Pakistan (2022 – Present): Focus on algorithms, machine learning, and AI architectures.
+
+## Engineering Philosophy
+
+Sara follows three core engineering principles:
+1. **Deterministic Control Over Non-Deterministic Models** — strict validation layers and schema enforcement around LLM outputs.
+2. **Tool-First Agent Architecture** — precise, atomic tools with clear API contracts and comprehensive error handling.
+3. **Empirical Evaluation Over Intuition** — benchmark test sets, synthetic edge cases, and automated regression evaluations.
+
+## Keywords
+
+AI Developer, Agentic AI, Autonomous Agents, Multi-Agent Systems, LangGraph, LangChain, RAG, Retrieval-Augmented Generation, FastAPI, Next.js, Python, TypeScript, pgvector, Vector Databases, Prompt Engineering, OpenAI, Gemini, Full-Stack AI, Pakistan, Islamabad
