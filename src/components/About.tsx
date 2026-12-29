@@ -70,7 +70,7 @@ export default function About() {
             id="about-heading"
             className="text-3xl sm:text-4xl font-bold tracking-tight text-[#18181B]"
           >
-            Engineering discipline for artificial intelligence.
+            Engineering AI for the real world.
           </h2>
         </div>
 

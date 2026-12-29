@@ -27,74 +27,74 @@ const SERVICES_DATA: ServiceCardData[] = [
   {
     id: 'automate',
     number: '01',
-    actionTitle: 'Automate',
-    tagline: 'AI Agents & Autonomous Workflows',
-    category: 'Autonomous Systems',
+    actionTitle: 'Build & Automate',
+    tagline: 'Custom AI Agents & Workflow Automation',
+    category: 'Agentic AI',
     icon: Bot,
     description:
-      'Autonomous multi-step execution loops with state management, dynamic tool dispatching, loop recovery, and background workers.',
+      'Intelligent agents that use tools, make decisions, and execute multi-step business workflows with human oversight.',
     problemSolved:
-      'Eliminates manual back-office tasks, human handoffs, and data re-entry bottlenecks by replacing fragile scripts with resilient agentic loops.',
+      'Reduce repetitive manual work and streamline complex business operations.',
     deliverables: [
-      'LangGraph multi-agent state machines & checkpointing',
-      'Automated triage, scraping, and synthesis pipelines',
-      'Human-in-the-loop approval gates & recovery policies',
+      'Custom AI agents and multi-agent systems',
+      'Business workflow automation',
+      'Human-in-the-loop approval systems',
     ],
-    ctaText: 'Discuss Workflow Automation',
+    ctaText: 'Automate Your Workflow',
   },
   {
     id: 'build',
     number: '02',
-    actionTitle: 'Build & Launch',
-    tagline: 'Full-Stack AI Web Applications',
+    actionTitle: 'Build & Deploy',
+    tagline: 'Production-Ready AI Applications',
     category: 'Product Engineering',
     icon: Layers,
     description:
-      'Production web applications pairing modern reactive interfaces with high-throughput Python backends and streaming LLM APIs.',
+      'End-to-end development of scalable AI-powered applications, from backend architecture to intuitive user interfaces.',
     problemSolved:
-      'Bridges raw AI models into accessible, intuitive digital products that users and non-technical stakeholders love using.',
+      'Turn AI ideas and prototypes into functional, deployable products.',
     deliverables: [
-      'Next.js 16 + TypeScript responsive frontends',
-      'FastAPI asynchronous streaming endpoints',
-      'Real-time token streaming with low-latency UX',
+      'Full-stack AI applications',
+      'API and third-party integrations',
+      'Cloud deployment and containerization',
     ],
-    ctaText: 'Build Your AI Application',
+    ctaText: 'Build Your AI Product',
   },
   {
     id: 'ground',
     number: '03',
-    actionTitle: 'Ground & Retrieve',
-    tagline: 'Document Assistants & Enterprise RAG',
-    category: 'Enterprise Intelligence',
+    actionTitle: 'Retrieve & Answer',
+    tagline: 'RAG Systems & Intelligent Assistants',
+    category: 'Knowledge Intelligence',
     icon: FileSearch,
     description:
-      'Enterprise knowledge retrieval engines combining semantic vector search, BM25 keyword matching, and citation cross-verification.',
+      'AI-powered knowledge systems that retrieve relevant information from business documents and generate context-aware responses.',
     problemSolved:
-      'Unlocks proprietary institutional knowledge trapped in complex PDFs and internal wikis with grounded, hallucination-resistant answers.',
+      'Help teams find accurate information faster across large collections of documents.',
     deliverables: [
-      'Hybrid dense + sparse vector indexing',
-      'Direct page and paragraph citation viewer',
-      'Pydantic structured schema output validation',
+      'Custom RAG pipelines',
+      'Vector databases and hybrid search',
+      'Document intelligence assistants',
     ],
-    ctaText: 'Implement Document RAG',
+    ctaText: 'Build Your Knowledge Assistant',
   },
   {
     id: 'optimize',
     number: '04',
-    actionTitle: 'Evaluate & Guard',
-    tagline: 'Guardrails, Benchmarks & Optimization',
-    category: 'Quality & Safety',
+    actionTitle: 'Evaluate & Optimize',
+    tagline: 'AI Integration, Evaluation & Performance',
+    category: 'AI Reliability',
     icon: ShieldAlert,
     description:
-      'Multi-layered evaluation suites, confidence thresholding, prompt optimization, and latency tuning for enterprise deployments.',
+      'Improve AI applications through structured outputs, evaluation workflows, performance optimization, and human oversight.',
     problemSolved:
-      'Protects brand reputation and compliance by preventing model drift, prompt injection, and hallucinations before reaching customers.',
+      'Improve the reliability, efficiency, and consistency of AI-powered applications.',
     deliverables: [
-      'Automated synthetic test suites (Ragas benchmarks)',
-      'Deterministic output filtering & schema constraints',
-      'Latency profiling & LLM token cache optimization',
+      'AI output validation and evaluation',
+      'Token usage and latency optimization',
+      'Human review and quality controls',
     ],
-    ctaText: 'Secure Your AI Pipeline',
+    ctaText: 'Optimize Your AI System',
   },
 ];
 
@@ -155,11 +155,11 @@ export default function Services() {
             id="services-heading"
             className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#18181B] text-balance"
           >
-            Capabilities designed to deliver measurable business impact.
+            From business challenges to intelligent AI solutions.
           </h2>
 
           <p className="text-base sm:text-lg text-[#52525B] text-pretty">
-            Hover or click a card to reveal the full context, deliverables, and CTA.
+            End-to-end AI engineering, from understanding your workflows to building, integrating, and deploying production-ready systems.
           </p>
         </div>
 

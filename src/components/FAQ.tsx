@@ -7,8 +7,9 @@ import {
   ShieldCheck,
   CalendarClock,
   Users,
-  Lock,
+  Plug,
   LifeBuoy,
+  Layers,
   X,
   MessageSquare,
   ArrowUpRight,
@@ -33,81 +34,94 @@ interface FAQItem {
 const FAQ_ITEMS: FAQItem[] = [
   {
     id: 'faq-1',
-    category: 'Capabilities',
+    category: '01 — Capabilities',
     icon: Cpu,
     colSpan: 'col-span-2',
     rowSpan: 'row-span-1',
     cardBg: '#18181B',
     iconBg: '#F9A66C',
     iconColor: '#18181B',
-    question: 'What types of AI projects and architectures do you build?',
+    question: 'What kind of AI systems do you build?',
     answer:
-      'I specialize in three core areas: (1) Autonomous multi-agent systems with state persistence and dynamic tool calling using LangGraph and Python, (2) Full-stack AI applications with streaming interfaces and modern UI (Next.js, TypeScript, FastAPI), and (3) Production-grade document knowledge assistants featuring semantic chunking, hybrid retrieval, and citation verification.',
+      'I build end-to-end AI applications, including autonomous agents, multi-agent workflows, intelligent automation platforms, and full-stack AI products. I connect language models with APIs, business tools, and existing systems to solve practical problems.',
   },
   {
     id: 'faq-2',
-    category: 'Quality & Safety',
+    category: '02 — AI Reliability',
     icon: ShieldCheck,
     colSpan: 'col-span-1',
     rowSpan: 'row-span-2',
     cardBg: '#FDF7F2',
     iconBg: '#FCE7D8',
     iconColor: '#4A6163',
-    question: 'How do you prevent hallucinations and ensure output reliability?',
+    question: 'How do you make AI agents reliable?',
     answer:
-      'I implement strict multi-layered engineering safeguards rather than relying solely on raw model prompts. This includes schema enforcement via Pydantic/Zod, deterministic post-processing guardrails, cross-verification of cited sources against retrieved document chunks, and systematic benchmarking with synthetic evaluation suites like Ragas before deployment.',
+      'I combine structured outputs, tool validation, human-in-the-loop approvals, evaluation, and error handling to make AI workflows more predictable and trustworthy.',
   },
   {
     id: 'faq-3',
-    category: 'Process',
+    category: '03 — Engineering Process',
     icon: CalendarClock,
     colSpan: 'col-span-1',
     rowSpan: 'row-span-1',
     cardBg: '#F9FAF4',
     iconBg: '#FFFFFF',
     iconColor: '#18181B',
-    question: 'What does a typical project engagement timeline look like?',
+    question: 'How do you approach a new AI project?',
     answer:
-      'A typical engagement starts with a 2–3 day architectural discovery sprint to define requirements and data flows. An interactive functional prototype is usually delivered within 1 to 2 weeks. Production hardening, API integration, evaluation benchmarks, and final deployment typically span 2 to 4 weeks depending on scope.',
+      'I start by understanding the business problem and identifying opportunities for automation. From there, I design the architecture, build a working prototype, integrate the required systems, and iterate based on real-world feedback.',
   },
   {
     id: 'faq-4',
-    category: 'Engagement',
+    category: '04 — Engagement',
     icon: Users,
     colSpan: 'col-span-1',
     rowSpan: 'row-span-1',
     cardBg: '#F9FAF4',
     iconBg: '#FFFFFF',
     iconColor: '#18181B',
-    question: 'Are you available for fractional consulting or freelance projects?',
+    question: 'Are you available for freelance or full-time opportunities?',
     answer:
-      'Yes. I am open to select freelance client projects, architectural audits, and fractional AI engineering roles. Whether you need a full greenfield AI application engineered from scratch or guidance optimizing existing LLM pipelines, we can structure an engagement to fit your milestones and budget.',
+      'Yes. I am open to freelance projects, AI engineering collaborations, and full-time opportunities involving agentic AI, intelligent automation, and full-stack development.',
   },
   {
     id: 'faq-5',
-    category: 'Security',
-    icon: Lock,
+    category: '05 — Integration',
+    icon: Plug,
     colSpan: 'col-span-1',
     rowSpan: 'row-span-1',
     cardBg: '#F9FAF4',
     iconBg: '#FFFFFF',
     iconColor: '#18181B',
-    question: 'Can you work with sensitive, proprietary on-premise data?',
+    question: 'Can you integrate AI into existing business systems?',
     answer:
-      'Absolutely. Systems can be engineered to run entirely inside your private cloud VPC (AWS, GCP, Azure) or on-premise using local open-source LLMs via vLLM or Ollama, and self-hosted vector databases like Qdrant or pgvector. Zero proprietary data ever leaves your designated security perimeter.',
+      'Yes. I build AI workflows that connect with existing APIs, databases, CRMs, email platforms, and business tools. My focus is making AI part of the existing workflow rather than creating another disconnected application.',
   },
   {
     id: 'faq-6',
-    category: 'Support',
+    category: '06 — Deployment & Support',
     icon: LifeBuoy,
     colSpan: 'col-span-1',
     rowSpan: 'row-span-1',
     cardBg: '#F9FAF4',
     iconBg: '#FFFFFF',
     iconColor: '#18181B',
-    question: 'What happens after deployment? Do you provide documentation and handover?',
+    question: 'What happens after deployment?',
     answer:
-      'Every project includes clean modular source code, comprehensive architecture documentation, setup runbooks, and telemetry logging hooks. I also offer transition training sessions for internal teams and optional ongoing maintenance retainers for continuous model and pipeline tuning.',
+      'I focus on maintainable code, clear documentation, monitoring, and practical handover. Where ongoing support is needed, I can help improve performance, reliability, and workflow capabilities.',
+  },
+  {
+    id: 'faq-7',
+    category: '07 — Technical Stack',
+    icon: Layers,
+    colSpan: 'col-span-1',
+    rowSpan: 'row-span-1',
+    cardBg: '#F9FAF4',
+    iconBg: '#FFFFFF',
+    iconColor: '#18181B',
+    question: 'What technologies do you work with?',
+    answer:
+      'My core stack includes Python, FastAPI, OpenAI Agents SDK, LangGraph, Next.js, TypeScript, PostgreSQL, and Docker. I select tools based on the problem rather than forcing every project into the same architecture.',
   },
 ];
 
@@ -152,10 +166,13 @@ export default function FAQ() {
               id="faq-heading"
               className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[#18181B] leading-tight"
             >
-              Everything you
+              Questions about
               <br />
-              <span className="text-[#A3A3A3]">want to know.</span>
+              <span className="text-[#A3A3A3]">working together?</span>
             </h2>
+            <p className="text-base sm:text-lg text-[#52525B] text-pretty">
+              Everything you need to know about my approach, capabilities, and how I build AI solutions.
+            </p>
           </div>
           <a
             href="#contact"

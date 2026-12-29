@@ -227,6 +227,19 @@ body {
   animation-play-state: paused;
 }
 
+@keyframes svg-dash-flow {
+  from {
+    stroke-dashoffset: 32;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.animate-svg-flow {
+  animation: svg-dash-flow 1.4s linear infinite;
+}
+
 
 /* ─── Reduced Motion Support ─────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {

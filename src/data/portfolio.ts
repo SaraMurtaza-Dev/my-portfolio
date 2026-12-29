@@ -121,7 +121,7 @@ export interface PortfolioData {
 export const portfolioData: PortfolioData = {
     profile: {
         name: 'Sara Murtaza',
-        role: 'AI Developer',
+        role: 'Forward Deployed AI Engineer',
         specialty: 'Agentic applications and full-stack AI development',
         location: 'Islamabad, Pakistan',
         email: 's.murtaza.dev@gmail.com',
@@ -136,8 +136,9 @@ export const portfolioData: PortfolioData = {
         // },
         bio: {
             paragraphs: [
-                "I am an AI developer focused on engineering software that bridges the gap between raw machine learning models and reliable, production-ready applications. My work centers on autonomous agents, tool orchestration, structured reasoning, and high-throughput retrieval pipelines.",
-                "I enjoy turning complex workflows into deterministic, transparent software that humans can trust. When I'm not architecting agent loops or optimizing vector stores, I focus on full-stack web interfaces that make advanced AI capabilities intuitive and accessible."
+                "I'm a Forward Deployed AI Engineer who bridges the gap between business challenges and intelligent software. I build end-to-end AI systems that combine autonomous agents, full-stack development, and workflow automation.",
+                "From understanding business requirements to designing, building, and deploying solutions, I work across the entire engineering lifecycle. My experience includes multi-agent systems, intelligent sales automation, voice AI, and enterprise integrations.",
+                "I believe AI should do more than generate responses — it should take meaningful action, solve operational problems, and deliver measurable business value."
             ],
             workingPrinciples: [
                 {

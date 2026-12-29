@@ -67,12 +67,12 @@ export default function Hero() {
 
             {/* Main Headline */}
             <h1 className="hero-headline text-4xl sm:text-5xl lg:text-[3.75rem] font-bold tracking-tight text-[#18181B] leading-[1.08] text-balance">
-              I build AI agents and applications that solve practical problems.
+              From business challenges to production-ready AI.
             </h1>
 
             {/* Supporting Copy */}
             <p className="hero-copy text-lg sm:text-xl text-[#52525B] leading-relaxed prose-max text-pretty" itemProp="description">
-              I connect language models, tools, and APIs to create useful workflows and web experiences.
+              I design, build, and deploy intelligent systems that automate workflows, connect business tools, and solve real operational challenges.
             </p>
 
             {/* Actions */}
@@ -90,7 +90,7 @@ export default function Hero() {
                 id="hero-cta-secondary"
                 className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#FFFFFF] border border-[#E4E4E7] text-[#18181B] font-medium text-sm hover:border-[#D4D4D8] hover:bg-[#F9FAF4] transition-all duration-200 shadow-2xs focus-visible:outline-none"
               >
-                <span>View Projects</span>
+                <span>Explore My Work</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
             </div>

@@ -15,9 +15,10 @@ export interface JourneyEntry {
   organization: string;
   role: string;
   period: string;
-  focus: string;
+  focus?: string;
   narrative: string;
   deliverables: string[];
+  deliverablesLabel?: string;
   technologies: string[];
   side: 'left' | 'right';
   connectedProject?: {
@@ -31,95 +32,108 @@ const JOURNEY_ENTRIES: JourneyEntry[] = [
     id: 'the-first-line-of-code',
     chapter: 'CHAPTER 01',
     organization: 'The First Line of Code',
-    role: 'From Pre-Med to Lifelong Coder',
-    period: '2022 · The Defining Catalyst',
-    focus: 'The Pivot from Medicine to Computing',
+    role: 'From Pre-Med to Computer Science',
+    period: '2022 · A new direction',
     narrative:
-      'Having completed my FSc Pre-Medical studies on track to become a doctor, I found myself with unexpected break time and casually enrolled in a government-backed digital skills workshop. During the very first lecture, a deep curiosity sparked. By the next class, when I typed and executed my first computer program, my entire worldview shifted. The thrill of deterministic logic and building software in real-time was electrifying. That afternoon, I abandoned medical ambitions for good: coding was no longer a hobby, it was my life’s obsession.',
+      'After completing my FSc in Pre-Medical, I joined a government-backed digital skills workshop during a break. I went in out of curiosity. By the time I ran my first program, I wanted to understand how software worked and what else I could build with it.\n\nThat experience led me to pursue a BS in Computer Science. What began as a short workshop became a new career direction.',
     deliverables: [
-      'Pivoted from medical sciences to Computer Science on day one of writing code.',
-      'Replaced rote memorization with deterministic problem-solving and immediate feedback loops.',
-      'Enrolled in BS Computer Science with total focus on computational theory and software construction.',
+      'Completed my FSc in Pre-Medical.',
+      'Wrote and executed my first computer program.',
+      'Enrolled in a BS in Computer Science.',
     ],
-    technologies: ['Python', 'C++', 'Computational Logic', 'Algorithms', 'Data Structures'],
+    technologies: ['Python', 'C++', 'Computational Logic', 'Data Structures'],
     side: 'left',
   },
   {
-    id: 'the-breakthrough-benchmark',
+    id: 'the-ai-awakening',
     chapter: 'CHAPTER 02',
-    organization: 'The Breakthrough',
-    role: 'Unshakeable Conviction in AI',
-    period: '2023 · The Turning Point',
-    focus: 'Competitive Technical Evaluation',
+    organization: 'The AI Awakening',
+    role: 'Finding my direction in machine learning',
+    period: '2023 · A turning point',
     narrative:
-      'As I plunged headfirst into Artificial Intelligence and machine learning, I carried the quiet imposter syndrome that often visits self-driven newcomers. That doubt evaporated during a competitive, high-stakes technical AI examination. When the results were published, I had earned the highest score in the cohort—surpassing even our course instructor. That pivotal afternoon changed my psychology forever: I wasn’t just an enthusiast in the audience; I had authentic, intuitive technical aptitude for AI.',
+      'As I explored machine learning, I wanted to know whether I could put what I was learning into practice. A competitive technical assessment gave me an answer: I earned the highest score in my cohort.\n\nThat result gave me the confidence to study machine learning and neural networks more deeply. I became interested in how models learn and how to turn that knowledge into useful software.',
     deliverables: [
-      'Achieved top ranking in a competitive AI technical assessment, outscoring the course instructor.',
-      'Replaced imposter syndrome with permanent confidence to tackle complex algorithmic systems.',
-      'Transitioned into autonomous research on machine learning models and neural representations.',
+      'Ranked first in my cohort’s AI technical assessment.',
+      'Built foundations in machine learning and neural networks.',
+      'Began exploring models through independent study.',
     ],
-    technologies: ['Machine Learning', 'Neural Networks', 'PyTorch', 'Linear Algebra', 'Python'],
+    technologies: ['Machine Learning', 'Neural Networks', 'Python', 'PyTorch'],
     side: 'right',
   },
   {
     id: 'beyond-static-software',
     chapter: 'CHAPTER 03',
     organization: 'Beyond Static Software',
-    role: 'Dense Retrieval & Semantic Memory',
-    period: '2024 · Systems Architecture',
-    focus: 'Vector Databases & Hybrid Search',
+    role: 'Giving AI access to relevant knowledge',
+    period: '2024 · Retrieval systems',
     narrative:
-      'Recognizing that traditional software is rigid while Large Language Models reason across language, I focused on high-precision Retrieval-Augmented Generation (RAG). I engineered semantic chunking algorithms with dynamic boundary detection, implemented dense vector representations using pgvector and ChromaDB, and designed hybrid search combining keyword BM25 with reciprocal rank fusion to eliminate hallucinations and give models reliable factual recall.',
+      'As I moved into large language models, I encountered a practical problem: a model could produce a convincing answer without having the information it needed.\n\nI started exploring retrieval-augmented generation (RAG) to ground answers in source documents. I worked on document chunking, vector search, and hybrid retrieval, learning how much the quality of an answer depends on the information the system retrieves.',
     deliverables: [
-      'Engineered hybrid retrieval pipelines combining BM25 keyword matching with dense semantic embeddings.',
-      'Solved tabular data extraction and context preservation across complex enterprise PDF manuals.',
-      'Implemented token budgeting, prompt caching, and reciprocal rank fusion reranking algorithms.',
+      'Built retrieval pipelines combining keyword and semantic search.',
+      'Worked on preserving context when extracting information from documents.',
+      'Explored token budgeting and retrieval ranking.',
     ],
-    technologies: ['LangChain', 'pgvector', 'ChromaDB', 'HuggingFace', 'OpenAI Embeddings', 'Hybrid Search'],
+    technologies: ['RAG', 'LangChain', 'pgvector', 'ChromaDB', 'Hybrid Search'],
     side: 'left',
   },
   {
     id: 'the-agentic-frontier',
     chapter: 'CHAPTER 04',
     organization: 'The Agentic Frontier',
-    role: 'Multi-Agent Systems & State Graphs',
-    period: '2024 — 2025 · Agent Engineering',
-    focus: 'Cyclic State Graphs & Tool Orchestration',
+    role: 'From answering questions to taking action',
+    period: '2024–2025 · Agent engineering',
     narrative:
-      'Simple one-shot prompt wrappers fail on complex, non-linear workflows. I ventured into the frontier of autonomous agent architectures: designing cyclic state graphs with LangGraph, dynamic tool dispatchers with automated JSON schema parameter validation, and persistent thread memory across user sessions. I built systems where agents can autonomously formulate plans, invoke external tools, inspect outputs, and self-correct.',
+      'Retrieval helped AI systems find information. My next question was how to make them act on it.\n\nI began building agents that could call tools, maintain state, and work through multi-step tasks. As the workflows grew more complex, I focused on making their behavior easier to control through structured outputs, validation, and checkpoints.\n\nOne project from this chapter was my YouTube Video Understanding Agent, which lets users explore video content through transcripts and AI-generated answers.',
     deliverables: [
-      'Constructed cyclic LangGraph execution loops with conditional routing and checkpoint persistence.',
-      'Engineered dynamic tool dispatchers with automated parameter validation and error repair.',
-      'Shipped the AI YouTube Video Understanding Agent featuring multi-modal reasoning and transcript search.',
+      'Built multi-step agent workflows with conditional routing.',
+      'Integrated external tools with structured inputs and outputs.',
+      'Developed a full-stack YouTube video understanding application.',
     ],
-    technologies: ['LangGraph', 'LangChain', 'OpenAI Agents SDK', 'Next.js', 'ChromaDB', 'DeepEval'],
+    technologies: ['OpenAI Agents SDK', 'LangGraph', 'FastAPI', 'Next.js'],
     side: 'right',
     connectedProject: {
       slug: 'youtube-video-agent',
-      label: 'YouTube Video Agent',
+      label: 'YouTube Video Understanding Agent',
     },
   },
   {
-    id: 'production-scale',
+    id: 'engineering-for-the-business',
     chapter: 'CHAPTER 05',
-    organization: 'Engineering at Scale',
+    organization: 'Engineering for the Business',
     role: 'AI Developer · FISTA Solutions',
-    period: 'Sep 2025 — Present · Enterprise Production',
-    focus: 'Reliable Autonomous Systems in Production',
+    period: 'Sep 2025 – Feb 2026 · Full-time experience',
     narrative:
-      'At FISTA Solutions, I brought research-grade AI concepts directly to client-facing enterprise production. I engineered autonomous agent workflows, high-throughput FastAPI streaming services, and scalable vector pipelines deployed with Docker. My core philosophy became deterministic control: wrapping probabilistic models in strict validation schemas, comprehensive evaluation benchmarks, and automated recovery to deliver software businesses can trust.',
+      'At FISTA Solutions, I applied agentic AI to business workflows. I built multi-agent automation platforms, AI sales development agents, email and influencer outreach systems, and conversational sales coaches.\n\nMy work spanned the full stack, from backend orchestration and third-party integrations to the interfaces people used to review and manage automated tasks. Human approval was an important part of that design, especially when agents drafted messages or acted on business data.',
     deliverables: [
-      'Developed production AI applications and autonomous agent pipelines powering client software.',
-      'Integrated streaming LLM backends (FastAPI) with real-time reactive user interfaces (Next.js).',
-      'Established empirical evaluation benchmarks (Ragas/DeepEval) achieving 94%+ faithfulness ratings.',
-      'Containerized multi-service AI stacks using Docker and deployed with PostgreSQL vector stores.',
+      'Built multi-agent workflows for email classification, extraction, and reply drafting.',
+      'Developed AI sales development and influencer outreach systems.',
+      'Integrated voice AI into conversational sales coaching.',
+      'Connected AI workflows with business tools and human review interfaces.',
     ],
-    technologies: ['Python', 'FastAPI', 'Docker', 'PostgreSQL', 'LangChain', 'OpenAI SDK', 'Next.js'],
+    technologies: ['Python', 'FastAPI', 'OpenAI Agents SDK', 'Next.js', 'PostgreSQL', 'Docker'],
     side: 'left',
     connectedProject: {
-      slug: 'enterprise-document-engine',
-      label: 'Enterprise Document Engine',
+      slug: 'email-business-automation',
+      label: 'Email & Business Automation Platform',
     },
+  },
+  {
+    id: 'forward-deployed-ai',
+    chapter: 'CHAPTER 06',
+    organization: 'Forward Deployed AI',
+    role: 'Independent AI Engineering',
+    period: 'Present · Business solutions',
+    narrative:
+      'Today, I’m bringing these experiences together through forward deployed AI engineering. I start with the business problem, identify where AI can help, and build the application around the people and workflows it needs to support.\n\nMy focus is on owning the path from requirements and architecture to integration, deployment, and improvement. I’m also offering custom AI agent and business automation services through Fiverr.',
+    deliverables: [
+      'Custom AI agents and multi-agent workflows.',
+      'Full-stack AI applications and business tool integrations.',
+      'Human-in-the-loop automation.',
+      'Deployment and ongoing improvement.',
+    ],
+    deliverablesLabel: 'Current Focus',
+    technologies: ['Agentic AI', 'Python', 'FastAPI', 'Next.js', 'Docker', 'MCP'],
+    side: 'right',
   },
 ];
 
@@ -288,7 +302,7 @@ export default function Journey() {
             ref={headerRef}
             className="text-2xl sm:text-3xl md:text-4xl font-semibold tracking-tight text-pretty leading-snug transition-colors duration-300"
           >
-            From the first line of code to autonomous AI systems.
+            From my first line of code to building AI solutions for real business problems.
           </h2>
           <p className="text-xs sm:text-sm text-zinc-400 font-mono max-w-xl mx-auto">
             The pivotal moments, mindset shifts, and technical breakthroughs that define my craft.
@@ -458,13 +472,15 @@ function EntryContent({
         )}
       </div>
 
-      {/* Narrative Description (matches paragraph under Techivation in screenshot) */}
-      <p
-        className={`text-xs sm:text-sm text-zinc-400 leading-relaxed font-normal max-w-lg transition-colors duration-200 ${isRightAlign ? 'md:ml-auto md:text-right' : 'md:mr-auto md:text-left'
+      {/* Narrative Description */}
+      <div
+        className={`space-y-2.5 text-xs sm:text-sm text-zinc-400 leading-relaxed font-normal max-w-lg transition-colors duration-200 ${isRightAlign ? 'md:ml-auto md:text-right' : 'md:mr-auto md:text-left'
           } ${isActive ? 'text-zinc-300' : 'text-zinc-400'}`}
       >
-        {entry.narrative}
-      </p>
+        {entry.narrative.split('\n\n').map((paragraph, pIdx) => (
+          <p key={pIdx}>{paragraph}</p>
+        ))}
+      </div>
 
       {/* Date Range (matches "May 2025 – Present" in screenshot) */}
       <div
@@ -504,7 +520,11 @@ function EntryContent({
             }}
             className="inline-flex items-center gap-1.5 text-xs font-mono text-[#F9A66C] hover:text-white transition-colors cursor-pointer"
           >
-            <span>{isExpanded ? 'Hide Key Milestones & Insights ▲' : 'View Key Milestones & Insights ▼'}</span>
+            <span>
+              {isExpanded
+                ? `Hide ${entry.deliverablesLabel || 'Key Milestones'} ▲`
+                : `View ${entry.deliverablesLabel || 'Key Milestones'} ▼`}
+            </span>
           </button>
 
           {isExpanded && (

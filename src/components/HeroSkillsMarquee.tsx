@@ -3,14 +3,12 @@
 import React from 'react';
 import {
   ArrowDown,
-  Database,
-  LineChart,
   Cloud,
-  Terminal,
-  Brain,
   Bot,
   Layout,
   Workflow,
+  Plug,
+  Cpu,
 } from 'lucide-react';
 
 interface MarqueeSkill {
@@ -22,52 +20,40 @@ interface MarqueeSkill {
 
 const marqueeSkills: MarqueeSkill[] = [
   {
-    name: 'BACKEND & DISTRIBUTED SYSTEMS',
-    icon: Database,
-    accentColor: '#F17A7E', // Soft Coral
-    glowColor: 'rgba(241, 122, 126, 0.45)',
-  },
-  {
-    name: 'BUSINESS ANALYTICS',
-    icon: LineChart,
-    accentColor: '#F17A7E', // Soft Coral
-    glowColor: 'rgba(241, 122, 126, 0.45)',
-  },
-  {
-    name: 'DEVOPS & CLOUD',
-    icon: Cloud,
-    accentColor: '#F17A7E', // Soft Coral
-    glowColor: 'rgba(241, 122, 126, 0.45)',
-  },
-  {
-    name: 'PROGRAMMING & PYTHON',
-    icon: Terminal,
-    accentColor: '#F17A7E', // Soft Coral
-    glowColor: 'rgba(241, 122, 126, 0.45)',
-  },
-  {
-    name: 'ML & DEEP LEARNING',
-    icon: Brain,
-    accentColor: '#F17A7E', // Soft Coral
-    glowColor: 'rgba(241, 122, 126, 0.45)',
-  },
-  {
-    name: 'AI AGENTS & RAG',
+    name: 'AGENTIC AI SYSTEMS',
     icon: Bot,
     accentColor: '#F9A66C', // Warm Apricot
     glowColor: 'rgba(249, 166, 108, 0.45)',
   },
   {
-    name: 'FRONTEND & UI ENGINEERING',
+    name: 'BUSINESS AUTOMATION',
+    icon: Cpu,
+    accentColor: '#F17A7E', // Soft Coral
+    glowColor: 'rgba(241, 122, 126, 0.45)',
+  },
+  {
+    name: 'FULL-STACK ENGINEERING',
     icon: Layout,
     accentColor: '#FFC94B', // Golden Amber
     glowColor: 'rgba(255, 201, 75, 0.45)',
   },
   {
-    name: 'TOOL ROUTING & ORCHESTRATION',
-    icon: Workflow,
+    name: 'AI INTEGRATIONS',
+    icon: Plug,
     accentColor: '#4A6163', // Slate Teal
     glowColor: 'rgba(74, 97, 99, 0.45)',
+  },
+  {
+    name: 'WORKFLOW ORCHESTRATION',
+    icon: Workflow,
+    accentColor: '#F9A66C', // Warm Apricot
+    glowColor: 'rgba(249, 166, 108, 0.45)',
+  },
+  {
+    name: 'PRODUCTION DEPLOYMENT',
+    icon: Cloud,
+    accentColor: '#F17A7E', // Soft Coral
+    glowColor: 'rgba(241, 122, 126, 0.45)',
   },
 ];
 
